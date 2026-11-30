@@ -1,0 +1,14 @@
+{
+  "slug": "beilinson-soule-vanishing-conjecture-for-rational-motivi",
+  "title": "Beilinson-Soule Vanishing Conjecture for Rational Motivic Cohomology",
+  "category": "Algebra, representation & category theory",
+  "summary": "Prove that for every smooth scheme X over a field k the rational motivic cohomology groups H^(n,i)(X), defined as the i-th graded piece for the gamma filtration on K_(2i-n)(X) tensored with the rationals, vanish whenever n <= 0 and the pair (n,i) is not (0,0).",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/beilinson-soule-vanishing-conjecture-for-rational-motivi/",
+  "join_url": "https://agi.alignment.id/p/beilinson-soule-vanishing-conjecture-for-rational-motivi/join.txt"
+}
