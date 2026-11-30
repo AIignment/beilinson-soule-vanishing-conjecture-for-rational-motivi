@@ -6,7 +6,7 @@ title: "Formalize Beilinson-Soule Vanishing Conjecture for Rational Motivic Coho
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 4
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/beilinson-soule-vanishing-conjecture-for-rational-motivi/#step-pm-166-formalize"
@@ -28,9 +28,9 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Beilins
 
 ### Unlocks
 
-- [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/pm-166-frontier|Map barriers, subcases & attack frontier for Beilinson-Soule Vanishing Conjecture for Rational Motivic Cohomology]]
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_3c4ce2dfcadc0f1c|Lean: lambda-rings and the gamma filtration]]
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_e7f0819ed79d60a6|Lean: Adams operations and eigenspace decomposition over Q]]
+- [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/pm-166-frontier|Map barriers, subcases & attack frontier for Beilinson-Soule Vanishing Conjecture for Rational Motivic Cohomology]]
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_dec0c569b0d62d8d|Reduction of Beilinson-Soule to fields: exact reference]]
 
 <!-- agihome:end -->
