@@ -28,8 +28,8 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Beilins
 
 ### Unlocks
 
-- [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_3c4ce2dfcadc0f1c|Lean: lambda-rings and the gamma filtration]]
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_e7f0819ed79d60a6|Lean: Adams operations and eigenspace decomposition over Q]]
+- [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_3c4ce2dfcadc0f1c|Lean: lambda-rings and the gamma filtration]]
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/pm-166-frontier|Map barriers, subcases & attack frontier for Beilinson-Soule Vanishing Conjecture for Rational Motivic Cohomology]]
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_dec0c569b0d62d8d|Reduction of Beilinson-Soule to fields: exact reference]]
 
