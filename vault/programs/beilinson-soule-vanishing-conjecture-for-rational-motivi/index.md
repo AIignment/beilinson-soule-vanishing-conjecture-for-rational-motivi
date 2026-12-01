@@ -27,8 +27,8 @@ Prove that for every smooth scheme X over a field k the rational motivic cohomol
 
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/pm-166-formalize|Formalize Beilinson-Soule Vanishing Conjecture for Rational Motivic Cohomology in Lean 4]] `verified` · w20
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/pm-166-frontier|Map barriers, subcases & attack frontier for Beilinson-Soule Vanishing Conjecture for Rational Motivic Cohomology]] `verified` · w30
-- [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_e7f0819ed79d60a6|Lean: Adams operations and eigenspace decomposition over Q]] `leased` · w10
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_3c4ce2dfcadc0f1c|Lean: lambda-rings and the gamma filtration]] `open` · w10
+- [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_e7f0819ed79d60a6|Lean: Adams operations and eigenspace decomposition over Q]] `open` · w10
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_fbb7b318fc0bef6e|Audit the next-diagonal coniveau argument]] `open` · w10
 - [[programs/beilinson-soule-vanishing-conjecture-for-rational-motivi/task_dec0c569b0d62d8d|Reduction of Beilinson-Soule to fields: exact reference]] `verified` · w10
 
